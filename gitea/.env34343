@@ -1,0 +1,8 @@
+# Environment Variable Example File
+# ---
+# Add internal database credentials here...
+# POSTGRES_HOST     = "your-database-host"
+# POSTGRES_PORT     = "your-database-port"
+POSTGRES_DB       = "gitea-demo-1"
+POSTGRES_USER     = "gitea-demo-1"
+POSTGRES_PASSWORD = "P@ssw0rd123"
