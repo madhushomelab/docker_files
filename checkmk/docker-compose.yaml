@@ -3,7 +3,7 @@ services:
     image: "checkmk/check-mk-raw:2.4.0-latest"
     container_name: "monitoring"
     environment:
-      - CMK_PASSWORD=Madhu@Password1
+      - CMK_PASSWORD=""yourpassword""
       - TZ=Asia/Kolkata
     volumes:
       - monitoring:/omd/sites
